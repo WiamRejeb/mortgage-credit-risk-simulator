@@ -19,7 +19,7 @@ The project combines statistical analysis, financial feature engineering, predic
 ## Model Performance
 
 | Metric | Result |
-|---|---:|
+|---|---|
 | Test ROC-AUC | 0.7971 |
 | Average Precision | 0.0821 |
 | Improvement over baseline AP | 4.63x |
