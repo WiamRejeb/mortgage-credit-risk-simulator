@@ -2,6 +2,7 @@
 # Mortgage Credit Risk & Lending Decision Simulator
 
 **Wiam Rejeb | UC Santa Barbara | Statistics and Data Science**
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/WiamRejeb/mortgage-credit-risk-simulator/blob/main/Mortgage_Credit_Risk_Analysis.ipynb)
 
 ## Project Overview
 
